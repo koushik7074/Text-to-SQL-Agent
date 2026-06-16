@@ -1,4 +1,4 @@
-# --------------------------Text-to-SQL-Agent------------------------
+# Text-to-SQL-Agent
 
 An AI-powered analytics assistant that converts natural language business questions into executable SQL queries. Built with **LangGraph**, **LangChain**, **OpenAI GPT**, and **FastAPI**.
 
